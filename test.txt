@@ -1,2 +1,0 @@
-Archivo de prueba de Chromium Launcher.
-Creado para comprobar que la conexión con GitHub funciona correctamente.
